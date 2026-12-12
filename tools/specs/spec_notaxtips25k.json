@@ -1,0 +1,5 @@
+{"name": "notaxtips25k", "scenes": [
+{"type": "hook", "title": "$25,000 of tips. Zero income tax?", "sub": "Tax years 2025 to 2028", "say": "Twenty five thousand dollars of tips, and no federal income tax."},
+{"type": "stat", "big": "$25,000", "count": 25000, "prefix": "$", "suffix": "", "label": "Yearly cap on the new tips deduction, even if you don't itemize", "say": "That's the yearly cap on the new tips deduction, even if you don't itemize."},
+{"type": "bars", "title": "Hypothetical: $10K tips, 12% bracket", "bars": [["Tips earned", 10000, "$10K"], ["Tax saved", 1200, "$1,200"]], "hl": 1, "say": "Ten thousand in tips, in the twelve percent bracket? About twelve hundred saved."},
+{"type": "cta", "title": "Over $150K income? It shrinks.", "sub": "Payroll tax still applies · Follow for more money math", "say": "Earn over one fifty K? It shrinks. Do you get tips? Follow for more money math."}]}
