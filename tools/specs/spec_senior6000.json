@@ -1,0 +1,7 @@
+{"name": "senior6000", "scenes": [
+{"type": "hook", "title": "Age 65+? $6,000 off your taxes", "sub": "Tax years 2025 to 2028", "say": "Sixty five or older? Six thousand dollars off your taxable income."},
+{"type": "stat", "big": "$6,000", "count": 6000, "prefix": "$", "suffix": "", "label": "New senior deduction, even if you don't itemize", "say": "It's a new senior deduction, even if you don't itemize."},
+{"type": "stat", "big": "$12,000", "count": 12000, "prefix": "$", "suffix": "", "label": "Married, both 65+? $6,000 each", "say": "Married, both sixty five? Twelve thousand."},
+{"type": "bars", "title": "Hypothetical: single, 12% bracket", "bars": [["Deduction", 6000, "$6,000"], ["Tax saved", 720, "$720"]], "hl": 1, "say": "In the twelve percent bracket, about seven twenty saved."},
+{"type": "stat", "big": "$75K", "label": "It shrinks above $75K income single, $150K joint", "say": "It shrinks above seventy five K single, one fifty K joint."},
+{"type": "cta", "title": "It ends after 2028.", "sub": "On top of the old 65+ deduction · Follow for more money math", "say": "And it ends after twenty twenty eight. Do you qualify? Follow for more money math."}]}

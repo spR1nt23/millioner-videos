@@ -1,0 +1,7 @@
+{"name": "postit1968", "scenes": [
+{"type": "hook", "title": "This glue was a failure", "sub": "Now it's on every desk", "say": "This glue was a failure. Now it's on every desk."},
+{"type": "stat", "big": "1968", "label": "3M chemist Spencer Silver wanted a stronger glue. His barely stuck", "say": "In nineteen sixty eight, Spencer Silver wanted a stronger glue. His barely stuck."},
+{"type": "stat", "big": "1974", "label": "Coworker Art Fry's bookmarks kept falling out of his choir hymnal", "say": "In seventy four, Art Fry's bookmarks kept falling out of his hymnal."},
+{"type": "stat", "big": "1977", "label": "Test sold in four cities as Press 'n Peel. It flopped", "say": "In seventy seven, a test in four cities flopped."},
+{"type": "stat", "big": "1980", "label": "Renamed and sold nationwide", "say": "In nineteen eighty, it got a new name."},
+{"type": "cta", "title": "The Post-it Note.", "sub": "Follow for more founder stories", "say": "The Post-it Note. Got one nearby? Follow for more founder stories."}]}
