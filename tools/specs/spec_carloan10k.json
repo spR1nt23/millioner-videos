@@ -1,0 +1,56 @@
+{
+"name": "carloan10k",
+"scenes": [
+{
+"type": "hook",
+"title": "New car loan? Up to $10,000 off",
+"sub": "Tax years 2025 to 2028",
+"say": "New car loan? Deduct up to ten thousand in interest."
+},
+{
+"type": "stat",
+"big": "$10,000",
+"count": 10000,
+"prefix": "$",
+"suffix": "",
+"label": "Yearly cap on deductible car loan interest",
+"say": "Even if you don't itemize."
+},
+{
+"type": "stat",
+"big": "Made in USA",
+"label": "New car, personal use, final assembly in the US. No leases",
+"say": "New, personal use, assembled in the U S."
+},
+{
+"type": "bars",
+"title": "Hypothetical: $40K loan, 7%, 22% bracket",
+"bars": [
+[
+"Year 1 interest",
+2581,
+"$2,581"
+],
+[
+"Tax saved",
+568,
+"$568"
+]
+],
+"hl": 1,
+"say": "Forty K at seven percent? About five seventy saved."
+},
+{
+"type": "stat",
+"big": "$100K",
+"label": "It shrinks above $100K income single, $200K joint",
+"say": "It shrinks above one hundred K single."
+},
+{
+"type": "cta",
+"title": "Keep your VIN handy.",
+"sub": "Claimed on Schedule 1-A · Follow for more money math",
+"say": "Made in the U S? Follow for more money math."
+}
+]
+}

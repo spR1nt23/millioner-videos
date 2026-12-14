@@ -1,0 +1,44 @@
+{
+"name": "velcroburrs",
+"scenes": [
+{
+"type": "hook",
+"title": "A weed stuck to his dog",
+"sub": "Now it's on your shoes",
+"say": "A weed stuck to his dog. Now it's on your shoes."
+},
+{
+"type": "stat",
+"big": "1940s",
+"label": "Swiss engineer George de Mestral pulled burrs off his dog after a walk",
+"say": "In the nineteen forties, George de Mestral pulled burrs off his dog."
+},
+{
+"type": "stat",
+"big": "Tiny hooks",
+"label": "Under a microscope, each burr had hooks that grabbed loops in fur",
+"say": "A microscope showed tiny hooks."
+},
+{
+"type": "stat",
+"big": "8 years",
+"count": 8,
+"prefix": "",
+"suffix": " years",
+"label": "Nearly that long to copy it in nylon",
+"say": "Copying them in nylon took nearly eight years."
+},
+{
+"type": "stat",
+"big": "Velours + Crochet",
+"label": "French for velvet + hook",
+"say": "Two French words. Velvet. Hook."
+},
+{
+"type": "cta",
+"title": "Velcro.",
+"sub": "Follow for more founder stories",
+"say": "Velcro. Wearing some? Follow for more founder stories."
+}
+]
+}
