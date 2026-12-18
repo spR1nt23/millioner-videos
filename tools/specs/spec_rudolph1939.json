@@ -1,0 +1,41 @@
+{
+"name": "rudolph1939",
+"scenes": [
+{
+"type": "hook",
+"title": "This Christmas icon was a store ad",
+"sub": "Given away free to shoppers",
+"say": "This Christmas icon began as a store ad."
+},
+{
+"type": "stat",
+"big": "1939",
+"label": "Montgomery Ward copywriter Robert L. May wrote a free holiday booklet",
+"say": "In nineteen thirty nine, a store copywriter wrote a free booklet."
+},
+{
+"type": "stat",
+"big": "2.4 million",
+"label": "Free copies handed out to shoppers that first season",
+"say": "Shoppers took two point four million copies."
+},
+{
+"type": "stat",
+"big": "1947",
+"label": "The store handed May the copyright",
+"say": "In nineteen forty seven, the store gave him the copyright."
+},
+{
+"type": "stat",
+"big": "1949",
+"label": "Brother-in-law Johnny Marks wrote a song. Gene Autry recorded it.",
+"say": "His brother in law made it a song."
+},
+{
+"type": "cta",
+"title": "Rudolph the Red-Nosed Reindeer.",
+"sub": "Follow for more founder stories",
+"say": "Rudolph the red nosed reindeer. Know the words?"
+}
+]
+}

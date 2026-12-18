@@ -1,0 +1,46 @@
+{
+"name": "overtime12500",
+"scenes": [
+{
+"type": "hook",
+"title": "Your overtime is partly tax-free",
+"sub": "Federal income tax, 2025 to 2028",
+"say": "Overtime is now partly tax free."
+},
+{
+"type": "stat",
+"big": "$12,500",
+"count": 12500,
+"prefix": "$",
+"label": "Max deduction a year ($25,000 joint). Shrinks above $150K income.",
+"say": "Deduct up to twelve thousand five hundred a year."
+},
+{
+"type": "stat",
+"big": "Only the half",
+"label": "Just the extra \"half\" in time-and-a-half counts",
+"say": "But only the extra half counts."
+},
+{
+"type": "bars",
+"hl": 1,
+"title": "$20/hr, 5 overtime hrs a week (hypothetical)",
+"bars": [["Overtime pay", 7800, "$7,800"], ["Deductible", 2600, "$2,600"]],
+"say": "Five extra hours a week at twenty dollars? Twenty six hundred deductible."
+},
+{
+"type": "stat",
+"big": "$312",
+"count": 312,
+"prefix": "$",
+"label": "Hypothetical tax saved in the 12% bracket",
+"say": "That's about three hundred twelve dollars saved."
+},
+{
+"type": "cta",
+"title": "Check your W-2 for overtime.",
+"sub": "Follow for more money math",
+"say": "Do you work overtime? Follow for more."
+}
+]
+}
