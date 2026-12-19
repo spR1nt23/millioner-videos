@@ -1,0 +1,41 @@
+{
+ "name": "supersoaker1982",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "A bathroom accident made this toy",
+   "sub": "Invented by a NASA lab engineer",
+   "say": "A NASA engineer's bathroom accident made this toy."
+  },
+  {
+   "type": "stat",
+   "big": "1982",
+   "label": "Lonnie Johnson was testing a heat pump that used water",
+   "say": "Nineteen eighty two. Lonnie Johnson tests a heat pump."
+  },
+  {
+   "type": "stat",
+   "big": "Splash!",
+   "label": "His nozzle shot a stream of water across the bathroom",
+   "say": "Water blasts across his bathroom."
+  },
+  {
+   "type": "stat",
+   "big": "1990",
+   "label": "Toy maker Larami launched it as the Power Drencher",
+   "say": "Nineteen ninety. It launches as the Power Drencher."
+  },
+  {
+   "type": "stat",
+   "big": "$200 million",
+   "label": "Sales in about two years",
+   "say": "Two years later, two hundred million in sales."
+  },
+  {
+   "type": "cta",
+   "title": "Its new name: Super Soaker.",
+   "sub": "Follow for more founder stories",
+   "say": "Then a new name. Super Soaker. Did you own one?"
+  }
+ ]
+}
