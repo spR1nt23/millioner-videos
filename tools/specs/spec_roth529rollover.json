@@ -1,0 +1,49 @@
+{
+ "name": "roth529rollover",
+ "scenes": [
+  {
+   "type": "hook",
+   "title": "Leftover 529 money?",
+   "sub": "It does not have to sit there",
+   "say": "Leftover college money? It's not stuck."
+  },
+  {
+   "type": "stat",
+   "big": "$35,000",
+   "count": 35000,
+   "prefix": "$",
+   "label": "Lifetime max a 529 can roll into the beneficiary's Roth IRA",
+   "say": "Up to thirty five thousand can move to their Roth I R A."
+  },
+  {
+   "type": "stat",
+   "big": "15 years",
+   "label": "529 open 15+ years; each year capped by the IRA limit ($7,500)",
+   "say": "The 529 must be fifteen years old."
+  },
+  {
+   "type": "bars",
+   "hl": 1,
+   "title": "$35K at 7%, 40 years (hypothetical)",
+   "bars": [
+    [
+     "Rolled over",
+     35000,
+     "$35K"
+    ],
+    [
+     "Year 40",
+     524106,
+     "$524K"
+    ]
+   ],
+   "say": "Hypothetical seven percent: about five twenty four K in forty years."
+  },
+  {
+   "type": "cta",
+   "title": "Check your plan's rules first.",
+   "sub": "Follow for more money math",
+   "say": "Check the rules. Do you have a 529?"
+  }
+ ]
+}

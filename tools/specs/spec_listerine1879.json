@@ -1,0 +1,10 @@
+{
+ "name": "listerine1879",
+ "scenes": [
+  {"type": "hook", "title": "Surgeons used it first", "sub": "Now it's in your bathroom", "say": "Surgeons used this before you ever gargled it."},
+  {"type": "stat", "big": "1879", "label": "A St. Louis chemist made a surgical antiseptic", "say": "Eighteen seventy nine. A St. Louis chemist makes a surgical antiseptic."},
+  {"type": "stat", "big": "1895", "label": "It was pitched to dentists for oral care", "say": "Eighteen ninety five. It is pitched to dentists."},
+  {"type": "stat", "big": "1914", "label": "Sold over the counter as a mouthwash", "say": "Nineteen fourteen. Anyone can buy it."},
+  {"type": "cta", "title": "Named for Joseph Lister: Listerine.", "sub": "Follow for more founder stories", "say": "Named after surgeon Joseph Lister. It's Listerine. Do you use it?"}
+ ]
+}
