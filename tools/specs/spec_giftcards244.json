@@ -1,0 +1,10 @@
+{
+ "name": "giftcards244",
+ "scenes": [
+  {"type": "hook", "title": "$27 billion is sitting in drawers", "sub": "Some of it could be yours", "say": "Twenty seven billion dollars is sitting in drawers."},
+  {"type": "stat", "big": "43%", "count": 43, "suffix": "%", "label": "of U.S. adults hold an unused gift card or credit (Bankrate, 2024)", "say": "Unused gift cards. Forty three percent of adults have one."},
+  {"type": "bars", "hl": 1, "title": "Average unused value per holder", "bars": [["2021", 116, "$116"], ["2024", 244, "$244"]], "say": "The average holder has two hundred forty four dollars."},
+  {"type": "stat", "big": "5 years", "label": "Federal minimum before funds expire. Fees can start after 12 idle months.", "say": "Funds last at least five years, but fees can start after one."},
+  {"type": "cta", "title": "Spend it on what you already buy.", "sub": "Follow for more money math", "say": "Use it on something you already buy. How much is in your drawer?"}
+ ]
+}

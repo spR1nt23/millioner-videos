@@ -1,0 +1,10 @@
+{
+ "name": "wrigley1891",
+ "scenes": [
+  {"type": "hook", "title": "His free gift beat his product. Twice.", "sub": "It later sold for about $23 billion", "say": "His free gift beat his product. Twice."},
+  {"type": "stat", "big": "$32", "count": 32, "prefix": "$", "label": "1891: he arrives in Chicago to sell soap", "say": "Eighteen ninety one. He lands in Chicago with thirty two dollars, selling soap."},
+  {"type": "stat", "big": "Gift #1", "label": "Free baking powder. People wanted it more than the soap.", "say": "He adds free baking powder. People want that more. So he sells it."},
+  {"type": "stat", "big": "Gift #2", "label": "Free chewing gum with every can. Same thing happened.", "say": "Then he adds free chewing gum. It happens again."},
+  {"type": "cta", "title": "William Wrigley. Yes, that gum.", "sub": "Follow for more founder stories", "say": "His name? William Wrigley. Juicy Fruit or Spearmint?"}
+ ]
+}
