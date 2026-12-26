@@ -1,0 +1,10 @@
+{
+ "name": "samsung1938",
+ "scenes": [
+  {"type": "hook", "title": "This tech giant started with dried fish", "sub": "You have probably used its products", "say": "This tech giant started with dried fish."},
+  {"type": "stat", "big": "1938", "label": "Daegu, Korea: Lee Byung-chul opens a small trading company", "say": "Nineteen thirty eight. A small trading company opens in Korea."},
+  {"type": "stat", "big": "Noodles", "label": "It also sold local groceries and its own noodles", "say": "It also sells groceries and noodles. No gadgets."},
+  {"type": "stat", "big": "31 years", "count": 31, "suffix": " years", "label": "later, in 1969, it finally enters electronics", "say": "Thirty one years later, it tries electronics."},
+  {"type": "cta", "title": "Samsung. Now No. 1 in smartphones.", "sub": "Follow for more founder stories", "say": "Now it's number one in smartphones. Samsung. Galaxy or iPhone?"}
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "name": "subs219",
+ "scenes": [
+  {"type": "hook", "title": "You think you pay $86. Try $219.", "sub": "The monthly bill nobody adds up", "say": "You think you pay eighty six dollars. Try two nineteen."},
+  {"type": "bars", "hl": 1, "title": "Monthly subscriptions (C+R Research, 2022)", "bars": [["Guess", 86, "$86"], ["Itemized", 219, "$219"]], "say": "That's subscriptions. People guessed low, then added them up."},
+  {"type": "stat", "big": "42%", "count": 42, "suffix": "%", "label": "forgot they were still paying for one they no longer use", "say": "Forty two percent forgot one they were still paying for."},
+  {"type": "stat", "big": "$252", "count": 252, "prefix": "$", "label": "average wasted per year on unused subscriptions (CNET, 2026)", "say": "Unused ones waste two hundred fifty two dollars a year."},
+  {"type": "cta", "title": "Check one card statement. Cancel one.", "sub": "Follow for more money math", "say": "Check your statement. Which one would you cancel first?"}
+ ]
+}
