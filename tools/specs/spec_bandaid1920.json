@@ -1,0 +1,10 @@
+{
+ "name": "bandaid1920",
+ "scenes": [
+  {"type": "hook", "title": "His wife kept cutting her fingers", "sub": "His fix is probably in your bathroom", "say": "His wife kept cutting her fingers in the kitchen."},
+  {"type": "stat", "big": "1920", "label": "Earle Dickson, a cotton buyer, sticks gauze onto surgical tape", "say": "Nineteen twenty. Earle Dickson sticks gauze onto surgical tape."},
+  {"type": "stat", "big": "18 inches", "count": 18, "suffix": " inches", "label": "long: the first strips sold in 1921 had to be cut to size", "say": "His employer sold it in eighteen inch strips. You cut your own."},
+  {"type": "stat", "big": "4 billion", "count": 4, "suffix": " billion", "label": "plus are now sold every year, says Johnson & Johnson", "say": "Now more than four billion are sold every year."},
+  {"type": "cta", "title": "The Band-Aid. Built for one person.", "sub": "Follow for more founder stories", "say": "The Band-Aid. What small problem would you fix?"}
+ ]
+}

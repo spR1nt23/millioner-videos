@@ -1,0 +1,10 @@
+{
+ "name": "unclaimed1in7",
+ "scenes": [
+  {"type": "hook", "title": "Is a state holding your money?", "sub": "It happens to about 1 in 7 Americans", "say": "Is a state holding your money right now?"},
+  {"type": "stat", "big": "1 in 7", "label": "Americans has unclaimed cash or property (NAUPA estimate)", "say": "About one in seven Americans has unclaimed cash or property."},
+  {"type": "stat", "big": "Forgotten", "label": "Old bank accounts, last paychecks, deposits, refunds", "say": "Think old bank accounts, last paychecks, forgotten deposits."},
+  {"type": "stat", "big": "$6 billion", "count": 6, "prefix": "$", "suffix": " billion", "label": "plus returned by states in fiscal 2026, a record", "say": "States returned over six billion dollars last fiscal year."},
+  {"type": "cta", "title": "Search free: MissingMoney.com", "sub": "Follow for more money math", "say": "Searching is free, at missing money dot com. Did you find any?"}
+ ]
+}
