@@ -1,0 +1,10 @@
+{
+ "name": "eitc1in5",
+ "scenes": [
+  {"type": "hook", "title": "1 in 5 skip this tax credit", "sub": "Eligible, but never claimed. Worth up to $8,231", "say": "One in five eligible workers skip this tax credit."},
+  {"type": "stat", "big": "EITC", "label": "Earned Income Tax Credit, for low to moderate incomes", "say": "It's the Earned Income Tax Credit."},
+  {"type": "bars", "title": "Max credit for 2026", "bars": [["No kids", 664, "$664"], ["1 child", 4427, "$4,427"], ["2 kids", 7316, "$7,316"], ["3+ kids", 8231, "$8,231"]], "hl": 3, "say": "Three kids? Up to eighty two hundred dollars. No kids can still count."},
+  {"type": "stat", "big": "April 15", "label": "2027: last day to claim a missed 2023 credit", "say": "Missed it for twenty twenty three? You have until April fifteenth."},
+  {"type": "cta", "title": "Check free: IRS EITC Assistant", "sub": "Follow for more money math", "say": "Check free on the IRS site. Did you ever miss it?"}
+ ]
+}

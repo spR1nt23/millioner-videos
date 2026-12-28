@@ -1,0 +1,10 @@
+{
+ "name": "jacuzzi1968",
+ "scenes": [
+  {"type": "hook", "title": "This luxury began with a sick toddler", "sub": "You know the family's last name", "say": "This luxury began with a toddler in pain."},
+  {"type": "stat", "big": "7 brothers", "count": 7, "suffix": " brothers", "label": "started the family firm: airplane propellers, then water pumps", "say": "His family made airplane propellers, then water pumps."},
+  {"type": "stat", "big": "1 pump", "label": "turned the home bathtub into arthritis therapy", "say": "The boy had arthritis. So his dad built a pump for the bathtub."},
+  {"type": "stat", "big": "1968", "label": "Roy, a younger relative, builds jets into the tub", "say": "In nineteen sixty eight, a relative built the jets into the tub."},
+  {"type": "cta", "title": "The family name? Jacuzzi.", "sub": "Follow for more founder stories", "say": "Their last name? Jacuzzi. Did you know it was a family?"}
+ ]
+}
