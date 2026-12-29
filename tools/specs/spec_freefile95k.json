@@ -1,0 +1,10 @@
+{
+ "name": "freefile95k",
+ "scenes": [
+  {"type": "hook", "title": "97% skip free tax software", "sub": "They qualify but don't use it", "say": "Ninety seven percent of eligible filers skip free tax software."},
+  {"type": "stat", "big": "Free File", "label": "The IRS program with partner tax software", "say": "It's called IRS Free File."},
+  {"type": "stat", "big": "$95,000", "count": 95000, "prefix": "$", "label": "or less in 2026 adjusted gross income (AGI)", "say": "The new income limit is ninety five thousand dollars."},
+  {"type": "bars", "title": "Cost of a federal return", "bars": [["Tax pro (avg)", 236, "$236"], ["Free File", 0, "$0"]], "hl": 1, "say": "A tax pro averages two hundred thirty six dollars. This is zero."},
+  {"type": "cta", "title": "Reopens January: IRS.gov/freefile", "sub": "Follow for more money math", "say": "It reopens in January. What did you pay last year?"}
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "name": "gatorade1965",
+ "scenes": [
+  {"type": "hook", "title": "Why don't football players pee?", "sub": "One question. Over $1 billion", "say": "Why don't football players pee after a game?"},
+  {"type": "stat", "big": "18 pounds", "count": 18, "suffix": " pounds", "label": "a player could sweat off in one game, a coach said", "say": "In nineteen sixty five, a coach asked a kidney doctor. They were sweating it all out."},
+  {"type": "stat", "big": "1st batch", "label": "so bad that tasters spat it out. His wife said: add lemon juice", "say": "The doctor mixed a drink. It tasted awful, until his wife said, add lemon."},
+  {"type": "stat", "big": "$1 billion+", "label": "in royalties for the inventors' trust by 2015", "say": "It has paid over a billion dollars in royalties."},
+  {"type": "cta", "title": "The Florida Gators. Gatorade.", "sub": "Follow for more founder stories", "say": "The team? The Florida Gators. Gatorade. Best flavor?"}
+ ]
+}
