@@ -1,0 +1,11 @@
+{
+ "name": "nutella1946",
+ "scenes": [
+  {"type": "hook", "title": "One jar sells every 2 seconds", "sub": "It began with a cocoa shortage", "say": "One jar sells every two seconds, thanks to a shortage."},
+  {"type": "stat", "big": "1946", "label": "Postwar Italy: cocoa was extremely scarce", "say": "Italy, nineteen forty six. Cocoa is scarce."},
+  {"type": "stat", "big": "Hazelnuts", "label": "Plenty of them grew around his town, Alba", "say": "So a pastry maker fills in with local hazelnuts."},
+  {"type": "stat", "big": "A loaf", "label": "The first version was solid. You sliced it onto bread", "say": "He sells it as a loaf you slice."},
+  {"type": "stat", "big": "1964", "label": "By now it's creamy, in a jar, with a new name", "say": "In nineteen sixty four, his son renames it."},
+  {"type": "cta", "title": "Nut + ella = Nutella", "sub": "Follow for more founder stories", "say": "Nut, plus ella. Nutella. Spoon or bread?"}
+ ]
+}
