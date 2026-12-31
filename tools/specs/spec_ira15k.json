@@ -1,0 +1,11 @@
+{
+ "name": "ira15k",
+ "scenes": [
+  {"type": "hook", "title": "$15,000 into an IRA, starting today?", "sub": "Two tax years are open at once", "say": "Starting today, you could put fifteen thousand dollars in an IRA."},
+  {"type": "bars", "title": "IRA limits, under age 50", "bars": [["2026", 7500, "$7,500"], ["2027", 7500, "$7,500"], ["Both", 15000, "$15,000"]], "hl": 2, "say": "Two tax years overlap right now."},
+  {"type": "stat", "big": "April 15", "label": "2027: last day to add money for 2026", "say": "Last year's window closes April fifteenth."},
+  {"type": "stat", "big": "$17,200", "count": 17200, "prefix": "$", "label": "both years combined, if you're 50 or older", "say": "Fifty or older? Seventeen thousand two hundred."},
+  {"type": "stat", "big": "The catch", "label": "You can't put in more than you earn for each year", "say": "But you need enough earned income."},
+  {"type": "cta", "title": "Tell your broker which year it's for", "sub": "Follow for more money math", "say": "So label the year. Is last year's full?"}
+ ]
+}

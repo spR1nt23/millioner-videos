@@ -1,0 +1,11 @@
+{
+ "name": "michelin1926",
+ "scenes": [
+  {"type": "hook", "title": "Chefs dream of it. It began by selling tires", "sub": "The story behind dining's famous award", "say": "Chefs dream of this award. It began by selling tires."},
+  {"type": "stat", "big": "1900", "label": "France: cars are still rare, so tires are a tough sell", "say": "France, nineteen hundred. Cars are rare."},
+  {"type": "stat", "big": "Free book", "label": "Maps, garages, hotels, and how to change a tire", "say": "So a tire maker gives drivers a free guide."},
+  {"type": "stat", "big": "More trips", "label": "More driving means more tires sold", "say": "More trips, more tires sold."},
+  {"type": "stat", "big": "1926", "label": "The guide starts marking fine restaurants with a star", "say": "In nineteen twenty six, restaurants start earning stars."},
+  {"type": "cta", "title": "The Michelin star", "sub": "Follow for more founder stories", "say": "The Michelin star. Would you drive hours for dinner?"}
+ ]
+}
