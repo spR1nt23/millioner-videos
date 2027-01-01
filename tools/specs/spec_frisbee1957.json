@@ -1,0 +1,11 @@
+{
+ "name": "frisbee1957",
+ "scenes": [
+  {"type": "hook", "title": "He sold a 5¢ cake pan for 25¢", "sub": "Then it became a famous toy", "say": "He sold a five cent cake pan for a quarter."},
+  {"type": "stat", "big": "5¢ to 25¢", "label": "Late 1930s, a California beach: Fred Morrison is tossing the pan for fun", "say": "A stranger saw him tossing it on a beach."},
+  {"type": "stat", "big": "An idea", "label": "He starts selling flying pans, then designs a plastic disc", "say": "So he sold more, then built a plastic one."},
+  {"type": "stat", "big": "1957", "label": "Toy maker Wham-O launches it as the Pluto Platter", "say": "In nineteen fifty seven, a toy company launched it."},
+  {"type": "stat", "big": "Pie tins", "label": "College students were already tossing tins from the Frisbie Pie Company", "say": "But students were already throwing tins from Frisbie pies."},
+  {"type": "cta", "title": "The Frisbee", "sub": "Follow for more founder stories", "say": "So it became the Frisbee. Can you throw one straight?"}
+ ]
+}

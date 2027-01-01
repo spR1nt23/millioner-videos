@@ -1,0 +1,11 @@
+{
+ "name": "ctc2300",
+ "scenes": [
+  {"type": "hook", "title": "One kid: up to $2,300 off your tax", "sub": "But not on the return you file this spring", "say": "One kid, up to twenty three hundred dollars off your tax."},
+  {"type": "bars", "title": "Child Tax Credit, max per child", "bars": [["2026 tax year", 2200, "$2,200"], ["2027 tax year", 2300, "$2,300"]], "hl": 1, "say": "The child tax credit just went up a hundred."},
+  {"type": "stat", "big": "The catch", "label": "2027 credit = the return you file in 2028", "say": "But this spring, you still claim the old amount."},
+  {"type": "stat", "big": "$1,800", "count": 1800, "prefix": "$", "label": "max you can get refunded per child for 2027, even if you owe no tax", "say": "Owe no tax? Up to eighteen hundred can be refunded."},
+  {"type": "stat", "big": "$200K", "label": "The credit starts shrinking above this income ($400K for joint filers)", "say": "Above two hundred thousand, it shrinks."},
+  {"type": "cta", "title": "Update your W-4 to feel it in 2027 paychecks", "sub": "Follow for more money math", "say": "Update your W four. How many kids do you have?"}
+ ]
+}
