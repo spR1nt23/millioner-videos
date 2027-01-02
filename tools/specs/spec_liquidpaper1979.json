@@ -1,0 +1,11 @@
+{
+ "name": "liquidpaper1979",
+ "scenes": [
+  {"type": "hook", "title": "She signed the wrong name and got fired", "sub": "Then she sold that name's company for $47.5 million", "say": "One wrong signature got her fired. Then she got rich."},
+  {"type": "stat", "big": "1950s", "label": "Dallas: Bette Nesmith, a bank secretary and single mom, hates retyping pages", "say": "Bette Nesmith was a bank secretary in Dallas."},
+  {"type": "stat", "big": "White paint", "label": "Window painters covered mistakes. So she covered her typos, then sold the paint", "say": "She painted over her typos, and sold the paint."},
+  {"type": "stat", "big": "Fired", "label": "She signed a bank letter with the name of her own company", "say": "Then she signed a bank letter with her own company's name."},
+  {"type": "stat", "big": "$47.5M", "label": "What Gillette paid for her company", "say": "Later, Gillette paid forty seven and a half million."},
+  {"type": "cta", "title": "Liquid Paper", "sub": "Follow for more founder stories", "say": "It was Liquid Paper. Did you ever use it?"}
+ ]
+}

@@ -1,0 +1,10 @@
+{
+ "name": "no1099",
+ "scenes": [
+  {"type": "hook", "title": "No 1099 for your side hustle?", "sub": "You could still owe tax", "say": "No ten ninety nine? You could still owe tax."},
+  {"type": "bars", "title": "When a client must send a 1099-NEC", "bars": [["Paid in 2025", 600, "$600"], ["Paid in 2026", 2000, "$2,000"]], "hl": 1, "say": "Clients now report from two thousand dollars, not six hundred."},
+  {"type": "stat", "big": "$400", "count": 400, "prefix": "$", "label": "in self-employment profit for the year, and you must file a return", "say": "But you must file at just four hundred in profit."},
+  {"type": "stat", "big": "$212", "count": 212, "prefix": "$", "label": "approx. self-employment tax on $1,500 profit, before any income tax", "say": "On fifteen hundred, that's about two hundred twelve in self employment tax."},
+  {"type": "cta", "title": "Log every payment and every expense", "sub": "Follow for more money math", "say": "So log your expenses too. What's your side hustle?"}
+ ]
+}
